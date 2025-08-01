@@ -1,0 +1,152 @@
+div{
+    background-color:rgb(252,243,243);
+    box-shadow:  rgba(0,0,0,0.2);;
+  
+  margin: auto;
+  max-width: 900px;
+  padding: 7px;
+  margin: auto;
+  overflow: hidden;
+
+}
+img{
+   width: 20%;
+}
+ /* .image{
+    max-width: 60%;
+    margin: auto;
+    max-width: 900px;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    border-radius: 10px;
+}  */
+ h1{
+    color: rgb(25, 123, 25);
+    text-align: center;
+    overflow: hidden;
+ }
+ .color{
+    color: grey;
+    display: flex;
+    font-size: 20px;
+    text-transform: capitalize;
+overflow: hidden;
+
+ }
+/* .underline {
+  width: 300px;
+  border-bottom: 1px solid black;
+  height: 30px;
+  overflow: hidden;
+}  */
+.star{
+   color: red;
+
+
+}
+ /* .form-label span {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background: white;
+  padding: 0 5px;
+  font-size: 14px;
+  color: #333;
+}  */
+
+/* .underline:active{
+   color: black;
+   position: relative;
+} */
+input:focus{
+   outline: none;
+   overflow: hidden;
+}
+
+.make{
+   width: 250px;
+   font-size: 20px;
+   overflow: hidden;
+border: none;
+padding: 4%;
+border-bottom: 2px solid green;
+text-align: center;
+outline: none;
+background-color: transparent;
+
+
+
+}
+
+
+
+
+/* h1{
+   color: #ccc;
+} */
+
+
+
+
+
+
+
+textarea{
+   width: 80%;
+   border: 1px solid #ccc;
+   border-radius: 3px;
+   padding: 8px;
+   font-family: Arial, Helvetica, sans-serif;
+   outline: none;
+overflow: hidden;
+}
+.file{
+ text-align: center;
+   border:3px dotted rgb(51, 175, 51);
+   width: 500px;
+   overflow: hidden;
+}
+.work-input:focus:hover{
+ 
+   color: green;
+overflow: hidden;
+}
+.button{
+   background-color: rgb(11, 97, 11);
+   color: white;
+   border-radius: 10px;
+   font-size: 30px;
+   width: 200px;
+   height: 80px;
+   overflow: hidden;
+}
+
+/* .areeba{
+   width: 300px;
+   border: none;
+   padding: 5%;
+   outline: none;
+   border-bottom: 2px solid green;
+   font-size: 15px;
+   text-align: left;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
